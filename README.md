@@ -13,12 +13,6 @@ Portfólio profissional de **Cassius Vinicius Barg**, com **modo claro/escuro**,
 - Hero com foto e fundo
 - Sobre Mim
 - Skills
-- Projetos (com vídeo da Pousada Happy)
-- Mídias (YouTube + LinkedIn)
+- Projetos
+- Mídias
 - Contato (E-mail, WhatsApp, Maps, Download CV)
-
-## ⚙️ Scripts
-- `npm run dev` → inicia ambiente de desenvolvimento
-- `npm run build` → gera versão de produção
-- `npm run preview` → pré-visualiza
-- `npm run deploy` → publica no GitHub Pages

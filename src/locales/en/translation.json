@@ -1,0 +1,149 @@
+{
+  "navbar": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certificates": "Certificates",
+    "media": "Media",
+    "contact": "Contact"
+  },
+  "hero": {
+    "name": "Cassius Vinicius Barg",
+    "title": "Full Stack Software Engineer",
+    "cta": "View Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "p1": "I am a Full Stack Software Engineer experienced in developing robust, scalable, and secure web applications, as well as management systems and REST APIs.",
+    "p2": "I work throughout the entire development cycle—from requirements analysis and system architecture to implementation, testing, and maintenance.",
+    "p3": "Proficient in Python, JavaScript, TypeScript, C#, C, and C++, with expertise in frameworks like React, Next.js, and Node.js.",
+    "p4": "My main skills include frontend (React, TailwindCSS, UX/UI), backend & APIs (Python, Node.js, Laravel), DevOps (Docker, GitHub, CI/CD, Cloud), and innovation with AI and automation.",
+    "p5": "Focused on delivering efficient, secure, and high-performance solutions using SOLID principles and agile methodologies like Scrum.",
+    "p6": "Driven by challenges and technical excellence, I aim to create innovative solutions that generate real impact and business value."
+  },
+  "skills": "Skills",
+  "presentation": {
+    "title": "🎥 My AI Presentation:"
+  },
+  "projects": {
+    "title": "Projects:"
+  },
+  "certificates": {
+    "title": "Certificates:"
+  },
+  "media": {
+    "title": "Media:"
+  },
+  "contact": {
+    "title": "Contact:",
+    "email": "E-mail",
+    "whatsapp": "WhatsApp",
+    "address": "Address",
+    "cv": "Download Resume",
+    "social": "Social Networks:"
+  },
+  "common": {
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "videos": {
+    "openInBrowser": "Click to open in your browser",
+    "items": {
+      "iacreo_translation": {
+        "title": "IA CREO - Localization",
+        "description": "Full website localization into Portuguese, terminology review, and cultural adaptation for a consistent experience to Brazilian users. I also ran navigation tests to validate visual and semantic alignment."
+      },
+      "auto_publish_app": {
+        "title": "AI-powered social auto-publishing app",
+        "description": "I built an app to schedule and publish AI-generated content to Facebook and Instagram. Content was created with IACreo.com: images, videos, articles, and ready-to-post assets. It automates tasks, saves time, and boosts social media operations."
+      },
+      "full_stack_quest_ad": {
+        "title": "Ad “Full Stack Quest” — AI production",
+        "description": "Promo for the “Full Stack Quest” podcast about software development, innovation, and emerging tech. I used AI for script, voice-over, and editing to deliver a modern, engaging piece."
+      },
+      "pousada_happy": {
+        "title": "Pousada Happy",
+        "description": "Promo video with drone footage highlighting the inn and nearby beaches. Goal: convey calm and invite new guests. Demonstrates my video production and digital marketing skills."
+      }
+    }
+  },
+  "skillsCarousel": {
+    "categories": [
+      {
+        "title": "🎨 Frontend Development",
+        "skills": ["React", "React Native", "JavaScript", "TypeScript", "TailwindCSS", "UX/UI", "Next.js", "Redux"]
+      },
+      {
+        "title": "⚙️ Backend & APIs",
+        "skills": ["Python", "Node.js", "Laravel", "REST API", "GraphQL", "Golang", "Java", "Microservices"]
+      },
+      {
+        "title": "🗄 Databases & Cloud",
+        "skills": ["SQL", "NoSQL (MongoDB)", "Cloud (AWS / GCP)", "Docker", "CI/CD", "Firebase", "PostgreSQL", "Redis"]
+      },
+      {
+        "title": "💻 Programming & Automation",
+        "skills": ["C++", "C#", "AI", "RPA"]
+      },
+      {
+        "title": "🎮 Game Development",
+        "skills": ["Unity", "Unreal Engine"]
+      },
+      {
+        "title": "🛠 Other",
+        "skills": ["Git & GitHub", "Agile", "Scrum", "Kanban"]
+      },
+      {
+        "title": "🌎 Languages",
+        "skills": ["Portuguese — Native", "English — Fluent"]
+      }
+    ]
+  },
+  "certificatesCarousel": {
+    "imageAltPrefix": "Certificate",
+    "items": [
+      {
+        "name": "Developer Essentials Track",
+        "description": "84h — Programming foundations, best practices, version control, API consumption, and an intro to modern frameworks (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/TZZLHZJGCRJJ",
+        "image": "/certificados/baseparadesenvolvedor.png"
+      },
+      {
+        "name": "HTML & CSS Developer Track",
+        "description": "116h — Advanced HTML5/CSS3: semantics, responsive design, flexbox, grid, and accessibility (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/1APJEQNDDTUJ",
+        "image": "/certificados/desenvolvedorhtmlecss.png"
+      },
+      {
+        "name": "JavaScript Developer Track",
+        "description": "168h — DOM, async, API consumption, OOP, and modern JS practices (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/L8QOOQFYCGCN",
+        "image": "/certificados/desenvolvedorjavascript.png"
+      },
+      {
+        "name": "Software Engineer Track",
+        "description": "52h — Requirements, modeling, architecture, design patterns, and quality/scale (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/KQ8WGKGVFVZU",
+        "image": "/certificados/engenheirodesoftware.png"
+      },
+      {
+        "name": "Flask Full-Stack Developer Track",
+        "description": "68h — Flask web apps, databases, auth, REST APIs, testing, and deployment (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/TKNKCP8NUHKQ",
+        "image": "/certificados/desenvolvedorflaskfullstack.png"
+      },
+      {
+        "name": "UX/UI Designer Track",
+        "description": "70h — User research, wireframes, prototyping, visual design, and accessibility (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/CEZ5IGM9LRZA",
+        "image": "/certificados/uxuidesigner.png"
+      },
+      {
+        "name": "AI Fundamentals for Devs (Santander Bootcamp 2024)",
+        "description": "42h — ML, neural networks, computer vision, and NLP with practical applications (DIO).",
+        "link": "https://www.dio.me/certificate/OORKOITN/share",
+        "image": "/certificados/fundamentosdeiaparadevssantander2024.png"
+      }
+    ]
+  }
+}

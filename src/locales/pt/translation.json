@@ -1,0 +1,149 @@
+{
+  "navbar": {
+    "about": "Sobre",
+    "skills": "Skills",
+    "projects": "Projetos",
+    "certificates": "Certificados",
+    "media": "Mídias",
+    "contact": "Contato"
+  },
+  "hero": {
+    "name": "Cassius Vinicius Barg",
+    "title": "Engenheiro de Software Full Stack",
+    "cta": "Ver Projetos"
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "p1": "Sou Engenheiro de Software Full Stack com experiência no desenvolvimento de aplicações web robustas, escaláveis e seguras, além de sistemas de gestão e APIs REST.",
+    "p2": "Atuo em todo o ciclo de desenvolvimento — da análise de requisitos e arquitetura de sistemas à implementação, testes e manutenção.",
+    "p3": "Proficiente em Python, JavaScript, TypeScript, C#, C e C++, com domínio de frameworks modernos como React, Next.js e Node.js.",
+    "p4": "Minhas principais competências incluem Frontend (React, TailwindCSS, UX/UI), Backend & APIs (Python, Node.js, Laravel), DevOps (Docker, GitHub, CI/CD, Cloud) e Inovação com IA e automação.",
+    "p5": "Focado em entregar soluções eficientes, seguras e de alta performance, aplicando princípios SOLID e metodologias ágeis como Scrum.",
+    "p6": "Sou movido por desafios e pela busca de excelência técnica, com o objetivo de desenvolver soluções inovadoras que gerem impacto real e valor de negócio."
+  },
+  "skills": "Skills",
+  "presentation": {
+    "title": "🎥 Minha Apresentação com IA:"
+  },
+  "projects": {
+    "title": "Projetos:"
+  },
+  "certificates": {
+    "title": "Certificados:"
+  },
+  "media": {
+    "title": "Mídias:"
+  },
+  "contact": {
+    "title": "Contato:",
+    "email": "E-mail",
+    "whatsapp": "WhatsApp",
+    "address": "Endereço",
+    "cv": "Baixar Currículo",
+    "social": "Redes Sociais:"
+  },
+  "common": {
+    "previous": "Anterior",
+    "next": "Próximo"
+  },
+  "videos": {
+    "openInBrowser": "Clique para abrir no navegador",
+    "items": {
+      "iacreo_translation": {
+        "title": "IA CREO - Tradução",
+        "description": "Tradução completa do site para português, revisão de terminologia e adaptação cultural para oferecer uma experiência consistente ao público brasileiro. Também realizei testes de navegação para validar o alinhamento visual e semântico."
+      },
+      "auto_publish_app": {
+        "title": "Aplicativo para publicação automática em redes sociais com IA",
+        "description": "Apresento o aplicativo que criei para agendar e publicar conteúdos gerados por IA diretamente no Facebook e Instagram. Os conteúdos foram produzidos com o IACreo.com, incluindo imagens, vídeos, artigos e posts prontos para redes sociais. Este projeto demonstra minha capacidade de desenvolver soluções que automatizam tarefas, economizam tempo e aumentam a eficiência na gestão de redes sociais."
+      },
+      "full_stack_quest_ad": {
+        "title": "Propaganda “Full Stack Quest” — Produção com IA",
+        "description": "Apresento “Full Stack Quest”, um podcast focado em desenvolvimento de software, inovação e tecnologias emergentes, criado com o auxílio de inteligência artificial. Neste vídeo publicitário, usei IA para gerar roteiro, locução e edição, oferecendo uma apresentação moderna, envolvente e automatizada."
+      },
+      "pousada_happy": {
+        "title": "Pousada Happy",
+        "description": "Criei este vídeo promocional para a Pousada Happy, utilizando filmagens com drone para destacar a beleza da pousada e das praias próximas. O objetivo foi transmitir uma sensação de tranquilidade e convidar novos hóspedes a conhecerem a região. Este projeto demonstra minha habilidade em produção audiovisual, edição de vídeo e marketing digital."
+      }
+    }
+  },
+  "skillsCarousel": {
+    "categories": [
+      {
+        "title": "🎨 Desenvolvimento Frontend",
+        "skills": ["React", "React Native", "JavaScript", "TypeScript", "TailwindCSS", "UX/UI", "Next.js", "Redux"]
+      },
+      {
+        "title": "⚙️ Backend & APIs",
+        "skills": ["Python", "Node.js", "Laravel", "REST API", "GraphQL", "Golang", "Java", "Microservices"]
+      },
+      {
+        "title": "🗄 Banco de Dados & Cloud",
+        "skills": ["SQL", "NoSQL (MongoDB)", "Cloud (AWS / GCP)", "Docker", "CI/CD", "Firebase", "PostgreSQL", "Redis"]
+      },
+      {
+        "title": "💻 Programação & Automação",
+        "skills": ["C++", "C#", "IA", "RPA"]
+      },
+      {
+        "title": "🎮 Desenvolvimento de Jogos",
+        "skills": ["Unity", "Unreal Engine"]
+      },
+      {
+        "title": "🛠 Outros",
+        "skills": ["Git & GitHub", "Agile", "Scrum", "Kanban"]
+      },
+      {
+        "title": "🌎 Idiomas",
+        "skills": ["Português — Nativo", "Inglês — Fluente"]
+      }
+    ]
+  },
+  "certificatesCarousel": {
+    "imageAltPrefix": "Certificado",
+    "items": [
+      {
+        "name": "Formação Base para Desenvolvedor",
+        "description": "84h — Fundamentos de programação, boas práticas, versionamento de código, consumo de APIs e introdução a frameworks modernos (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/TZZLHZJGCRJJ",
+        "image": "/certificados/baseparadesenvolvedor.png"
+      },
+      {
+        "name": "Formação Desenvolvedor HTML e CSS",
+        "description": "116h — HTML5 e CSS3 avançados: semântica, responsividade, flexbox, grid e acessibilidade (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/1APJEQNDDTUJ",
+        "image": "/certificados/desenvolvedorhtmlecss.png"
+      },
+      {
+        "name": "Formação Desenvolvedor JavaScript",
+        "description": "168h — DOM, programação assíncrona, consumo de APIs, orientação a objetos e práticas modernas de JavaScript (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/L8QOOQFYCGCN",
+        "image": "/certificados/desenvolvedorjavascript.png"
+      },
+      {
+        "name": "Formação de Engenheiro de Software",
+        "description": "52h — Levantamento de requisitos, modelagem, arquitetura, padrões de projeto e boas práticas de desenvolvimento (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/KQ8WGKGVFVZU",
+        "image": "/certificados/engenheirodesoftware.png"
+      },
+      {
+        "name": "Formação Desenvolvedor Flask Full-Stack",
+        "description": "68h — Desenvolvimento de aplicações web com Flask, banco de dados, autenticação, APIs REST, testes e deploy (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/TKNKCP8NUHKQ",
+        "image": "/certificados/desenvolvedorflaskfullstack.png"
+      },
+      {
+        "name": "Formação UX/UI Designer",
+        "description": "70h — Pesquisa com usuários, wireframes, protótipos, design visual e boas práticas de acessibilidade (TreinaWeb).",
+        "link": "https://www.treinaweb.com.br/certificado/CEZ5IGM9LRZA",
+        "image": "/certificados/uxuidesigner.png"
+      },
+      {
+        "name": "Fundamentos de IA para Devs (Bootcamp Santander 2024)",
+        "description": "42h — Machine Learning, redes neurais, visão computacional e NLP com aplicações práticas (DIO).",
+        "link": "https://www.dio.me/certificate/OORKOITN/share",
+        "image": "/certificados/fundamentosdeiaparadevssantander2024.png"
+      }
+    ]
+  }
+}
